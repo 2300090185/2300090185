@@ -41,14 +41,14 @@
     </td>
   </tr>
   <tr>
-    <td><b>Agent Mira</b></td>
-    <td>Engineering capstone project (AIML-66), 4-person team</td>
-    <td><i>Coming soon</i></td>
-  </tr>
-  <tr>
-    <td><b>NavIC Localization Research</b></td>
-    <td>Integrity-aware NavIC localization for autonomous vehicles on Indian roads</td>
-    <td><i>Coming soon</i></td>
+    <td><a href="https://github.com/2300090185/agent-mira"><b>Agent Mira</b></a></td>
+    <td>Event-driven multi-agent LLM platform (Planner, Researcher, Executor) with runtime stop limits, a human-approval gateway and a SHA-256 hash-chained audit log. Capstone project (AIML-66), 4-person team.</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,sqlite,js,docker&perline=5" height="32" alt="Python, FastAPI, SQLite, JavaScript, Docker"/><br/>
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+    </td>
   </tr>
 </table>
 
