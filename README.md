@@ -1,16 +1,77 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm N. C. Krishna Saran 👋</h1>
+<p align="center">
+  <b>AI Engineer · Data Analyst · Tech Community Leader</b><br/>
+  B.Tech CS&IT @ KL University (2023–2027)
+</p>
 
-<!--
-**2300090185/2300090185** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I build data and AI systems, from crime-pattern analysis to automated code evaluation.
+- **Data Analyst Team Lead, Forensic Science Laboratory, Andhra Pradesh Police** (Oct–Nov 2026): led a team analysing FIR and case data for crime patterns and presented the findings to senior officials.
+- **Student Council President, Technology & Innovation and External Affairs & Innovation, KL University**: I lead 36 technical clubs and coordinate the Technology Council, the Innovation & Entrepreneurship Council (IIE), the Website Council and Outreach & Digital Operations. I've mentored 6,000+ interns.
+- **Technical Team Leader** at Nightclub by Founder Labs, a builder community in Hyderabad.
+
+### Featured projects
+
+<table>
+  <tr>
+    <th>Project</th>
+    <th>What it does</th>
+    <th>Tech stack</th>
+  </tr>
+  <tr>
+    <td><b>Continuous Coding Evaluation</b></td>
+    <td>Automated evaluation pipeline for code submissions, with code-quality metrics and experiment tracking (85 passing tests)</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,react,docker,sqlite&perline=5" height="32" alt="Python, FastAPI, React, Docker, SQLite"/><br/>
+      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
+      <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC"/>
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>ANNAPURNA</b></td>
+    <td>Food-waste measurement and reduction system for KL University (SDG 2: Zero Hunger). I lead a 7-person team on it. <i>In progress.</i></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,postgres,prisma&perline=5" height="32" alt="Next.js, TypeScript, Tailwind, PostgreSQL, Prisma"/><br/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Agent Mira</b></td>
+    <td>Engineering capstone project (AIML-66), 4-person team</td>
+    <td><i>Coming soon</i></td>
+  </tr>
+  <tr>
+    <td><b>NavIC Localization Research</b></td>
+    <td>Integrity-aware NavIC localization for autonomous vehicles on Indian roads</td>
+    <td><i>Coming soon</i></td>
+  </tr>
+</table>
+
+### Tech stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css" alt="Python, TypeScript, JavaScript, HTML, CSS"/>
+
+**Frameworks & libraries**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi" alt="React, Next.js, Tailwind CSS, FastAPI"/>
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,prisma,sqlite" alt="PostgreSQL, Prisma, SQLite"/>
+
+**DevOps & tools**<br/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="Docker, Git, GitHub, VS Code"/>
+
+**AI / ML & platforms**<br/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+<img src="https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC"/>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce"/>
+
+<!-- Certifications: fill in later -->
+
+---
+<p align="center"><i>Building at the intersection of AI, data and community.</i></p>
