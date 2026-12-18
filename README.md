@@ -22,6 +22,34 @@
     <th>Tech stack</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/2300090185/agent-mira"><b>Agent Mira</b></a></td>
+    <td>Event-driven multi-agent LLM platform (Planner, Researcher, Executor) with runtime stop limits, a human-approval gateway and a SHA-256 hash-chained audit log. Capstone project (AIML-66), 4-person team.</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,sqlite,js,docker&perline=5" height="32" alt="Python, FastAPI, SQLite, JavaScript, Docker"/><br/>
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/2300090185/Linkedln-Ai-Agent-"><b>NexusAI LinkedIn Agent</b></a></td>
+    <td>Multi-agent pipeline that reads live tech news, ranks the stories and drafts ready-to-publish LinkedIn posts with Gemini.</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,nextjs,ts,tailwind&perline=5" height="32" alt="Python, FastAPI, Next.js, TypeScript, Tailwind"/><br/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/2300090185/PANCHYAT-RAJ"><b>Panchayati Raj Awards Portal</b></a></td>
+    <td>Full-stack portal for rural development awards: online nominations, jury scorecards, admin review and analytics, plus a Flutter app.</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,flutter&perline=5" height="32" alt="React, Vite, Node.js, Express, Flutter"/><br/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+    </td>
+  </tr>
+  <tr>
     <td><b>Continuous Coding Evaluation</b></td>
     <td>Automated evaluation pipeline for code submissions, with code-quality metrics and experiment tracking (85 passing tests)</td>
     <td>
@@ -40,16 +68,6 @@
       <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
     </td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/2300090185/agent-mira"><b>Agent Mira</b></a></td>
-    <td>Event-driven multi-agent LLM platform (Planner, Researcher, Executor) with runtime stop limits, a human-approval gateway and a SHA-256 hash-chained audit log. Capstone project (AIML-66), 4-person team.</td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=py,fastapi,sqlite,js,docker&perline=5" height="32" alt="Python, FastAPI, SQLite, JavaScript, Docker"/><br/>
-      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
-      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
-      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
-    </td>
-  </tr>
 </table>
 
 ### Tech stack
@@ -58,7 +76,7 @@
 <img src="https://skillicons.dev/icons?i=py,ts,js,html,css" alt="Python, TypeScript, JavaScript, HTML, CSS"/>
 
 **Frameworks & libraries**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi" alt="React, Next.js, Tailwind CSS, FastAPI"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,nodejs,express,flutter" alt="React, Next.js, Tailwind CSS, FastAPI, Node.js, Express, Flutter"/>
 
 **Databases**<br/>
 <img src="https://skillicons.dev/icons?i=postgres,prisma,sqlite" alt="PostgreSQL, Prisma, SQLite"/>
